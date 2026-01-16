@@ -1,0 +1,30 @@
+# -----------------------
+# Odoo / Docker
+# -----------------------
+
+# Persistent data (volumes)
+data/
+
+# Odoo real config (use example instead)
+config/odoo.conf
+
+# Environment variables
+.env
+*.env
+
+# Logs & runtime files
+*.log
+*.pid
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+
+# Backup files
+*.bak
+*.tmp

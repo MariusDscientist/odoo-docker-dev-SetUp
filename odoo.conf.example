@@ -1,0 +1,31 @@
+[options]
+
+; -----------------------
+; Database configuration
+; -----------------------
+db_host = postgres
+db_port = postgres_port
+db_user = **db_user**
+db_password = **db_password**
+
+; -----------------------
+; Master password
+; -----------------------
+admin_passwd = **password**
+
+; -----------------------
+; Addons
+; -----------------------
+addons_path = /usr/lib/python3/dist-packages/odoo/addons,/mnt/extra-addons
+
+; -----------------------
+; Data directory
+; -----------------------
+data_dir = /var/lib/odoo
+
+; -----------------------
+; Server
+; -----------------------
+http_port = **port**
+workers = 0
+
